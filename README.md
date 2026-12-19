@@ -4,6 +4,9 @@ Engineering leader (VP Engineering / CTO) who still builds. 20 years across Indi
 
 These days I build retrieval and agent systems, and I measure them: most projects below come with a benchmark you can rerun.
 
+**Case studies**
+- [From monthly to daily sanctions screening](https://rahulbansalc6414.github.io/aml-screening/): AML re-screening taken from 318 to 3,830 customers per second (12x), 40M customers in under 3 hours with identical alerts. Each fix moved the bottleneck: search, database, compute.
+
 **Open source**
 - [whowhen-rag](https://github.com/rahulbansalc6414/whowhen-rag): finds the "who" and "when" in a RAG question and turns them into metadata filters (SQL, Chroma, Qdrant). A free regex runs first, a cheap classifier second, and your LLM only when one of them says yes. On PyPI: `pip install whowhen-rag`.
 - [llama_index #24319](https://github.com/run-llama/llama_index/pull/24319): Notion reader fix: paginate block children, read table rows and mentions.
