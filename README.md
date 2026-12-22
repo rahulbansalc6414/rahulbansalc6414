@@ -1,6 +1,6 @@
 ### Rahul Bansal
 
-Engineering leader (VP Engineering / CTO) who still builds. 20 years across India and Southeast Asia: fintech, payments, AML, privacy, and now production AI.
+Engineering leader and applied AI architect who still builds. 20 years across India and Southeast Asia: fintech, payments, AML, privacy, and now production AI.
 
 These days I build retrieval and agent systems, and I measure them: most projects below come with a benchmark you can rerun.
 
